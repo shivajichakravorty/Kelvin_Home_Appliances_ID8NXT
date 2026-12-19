@@ -80,8 +80,7 @@ See [`client_note.md`](client_note.md) for the full recommendation sent to the H
 
 ## Running at 1,800 Emails/Week (Scale & Review Loop)
 
-- **Infrastructure & cost (~7,800 emails/month):** The volume is small (~260 emails/day). Keep the deterministic Python guardrails in front and add a small containerized worker + Postgres (~$15–$35/month), live read-only helpdesk/ticket/order API integrations, and a budget-tier LLM only for ambiguous phrasing or draft polishing (~$2–$6/month in API costs at typical token volumes).
-- **Review & trust loop:** Route emails into three helpdesk queues (**Priority/Escalate**, **Draft Ready**, **Auto-Routed/Low-Noise**). Log whether agents send drafts as-is, edit them, or override the action. Track **zero missed criticals** and **>90% unedited draft acceptance** over two weeks before considering narrow auto-send for verified, first-touch `scheduled` status checks only.
+- **Infrastructure & cost (approx. 7,800 emails/month):** The volume is small (260 emails/day). Keep the deterministic Python guardrails in front and add a small containerized worker + Postgres ($15–$35/month), live read-only helpdesk/ticket/order API integrations, and a budget-tier LLM only for ambiguous phrasing or draft polishing (roughly $2–$6/month in API costs at typical token volumes).
 
 ---
 
