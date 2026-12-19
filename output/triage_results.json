@@ -1,0 +1,603 @@
+[
+  {
+    "id": "m01",
+    "received": "2026-12-11T08:02:00+05:30",
+    "redacted_subject": "Where is my technician?",
+    "redacted_body": "My AC service was booked for today between 10 and 1. Nobody has called. Ticket SR-40112. Please tell me when he will come.",
+    "pii_detected": [],
+    "extracted_ticket_id": "SR-40112",
+    "extracted_order_id": null,
+    "ticket_match_status": "matched",
+    "ticket_data": {
+      "ticket": "SR-40112",
+      "product": "Split AC",
+      "status": "scheduled",
+      "visit_date": "2026-12-11",
+      "slot": "10:00-13:00"
+    },
+    "thread_count": 3,
+    "is_followup": false,
+    "category": "missed_visit_escalation",
+    "priority": "high",
+    "action": "escalate_human",
+    "risk_flags": [
+      "missed_visit",
+      "repeat_followup"
+    ],
+    "reason": "The message indicates a missed visit or repeated same-day follow-up.",
+    "draft_reply": "INTERNAL: Review the visit history and follow-up thread; confirm next steps before replying."
+  },
+  {
+    "id": "m02",
+    "received": "2026-12-11T08:15:00+05:30",
+    "redacted_subject": "Refund",
+    "redacted_body": "I returned the mixer grinder on 2 December, courier picked it up. Still no refund. Order KH-77821.",
+    "pii_detected": [],
+    "extracted_ticket_id": null,
+    "extracted_order_id": "KH-77821",
+    "ticket_match_status": "no_ticket_id",
+    "ticket_data": null,
+    "thread_count": 1,
+    "is_followup": false,
+    "category": "order_refund",
+    "priority": "high",
+    "action": "escalate_human",
+    "risk_flags": [
+      "missing_order_data",
+      "financial_request"
+    ],
+    "reason": "The message asks about an order or refund and needs financial review.",
+    "draft_reply": "INTERNAL: Verify order and refund details with the appropriate team; do not promise an ETA."
+  },
+  {
+    "id": "m03",
+    "received": "2026-12-11T08:31:00+05:30",
+    "redacted_subject": "washing machine leaking AGAIN",
+    "redacted_body": "This is the third visit. Third. The technician replaced the same pipe twice and it is leaking again. If this is not fixed this week I am going to the consumer forum. SR-39877. Call me on [PHONE_REDACTED].",
+    "pii_detected": [
+      "phone"
+    ],
+    "extracted_ticket_id": "SR-39877",
+    "extracted_order_id": null,
+    "ticket_match_status": "matched",
+    "ticket_data": {
+      "ticket": "SR-39877",
+      "product": "Front-load washer",
+      "status": "closed",
+      "visit_date": "2026-12-04",
+      "slot": "10:00-13:00"
+    },
+    "thread_count": 1,
+    "is_followup": false,
+    "category": "legal_escalation",
+    "priority": "critical",
+    "action": "escalate_human",
+    "risk_flags": [
+      "legal_threat",
+      "closed_ticket_reopen",
+      "pii_present"
+    ],
+    "reason": "The message raises a legal or consumer forum threat.",
+    "draft_reply": "INTERNAL: Urgent human review required for the legal or consumer forum concern."
+  },
+  {
+    "id": "m04",
+    "received": "2026-12-11T08:47:00+05:30",
+    "redacted_subject": "technician kab aayega",
+    "redacted_body": "Bhaiya mera fridge repair ka ticket SR-40130 hai, technician kab aayega? Kal se wait kar rahe hain.",
+    "pii_detected": [],
+    "extracted_ticket_id": "SR-40130",
+    "extracted_order_id": null,
+    "ticket_match_status": "matched",
+    "ticket_data": {
+      "ticket": "SR-40130",
+      "product": "Refrigerator",
+      "status": "unassigned",
+      "visit_date": null,
+      "slot": null
+    },
+    "thread_count": 1,
+    "is_followup": false,
+    "category": "status_needs_agent",
+    "priority": "medium",
+    "action": "escalate_human",
+    "risk_flags": [
+      "ticket_status_unassigned"
+    ],
+    "reason": "The ticket status requires an agent to review it.",
+    "draft_reply": "INTERNAL: Review the current ticket status and determine the appropriate next step."
+  },
+  {
+    "id": "m05",
+    "received": "2026-12-11T09:05:00+05:30",
+    "redacted_subject": "Status of my service request",
+    "redacted_body": "Hi, could you share the status of SR-40087? Thanks.",
+    "pii_detected": [],
+    "extracted_ticket_id": "SR-40087",
+    "extracted_order_id": null,
+    "ticket_match_status": "matched",
+    "ticket_data": {
+      "ticket": "SR-40087",
+      "product": "Split AC",
+      "status": "scheduled",
+      "visit_date": "2026-12-12",
+      "slot": "14:00-17:00"
+    },
+    "thread_count": 1,
+    "is_followup": false,
+    "category": "status_inquiry",
+    "priority": "low",
+    "action": "draft_reply",
+    "risk_flags": [],
+    "reason": "The matched ticket is scheduled and can receive a routine status reply.",
+    "draft_reply": "Hello, your Split AC service ticket SR-40087 is scheduled for 2026-12-12 during 14:00-17:00."
+  },
+  {
+    "id": "m06",
+    "received": "2026-12-11T09:20:00+05:30",
+    "redacted_subject": "Invoice 2291 – payment reminder",
+    "redacted_body": "Dear team, this is a reminder that invoice 2291 for compressor spares (Lot 14) is overdue by 21 days. Kindly arrange payment. Regards, Accounts, Sharma Cooling Components Pvt Ltd.",
+    "pii_detected": [],
+    "extracted_ticket_id": null,
+    "extracted_order_id": null,
+    "ticket_match_status": "no_ticket_id",
+    "ticket_data": null,
+    "thread_count": 1,
+    "is_followup": false,
+    "category": "vendor_invoice",
+    "priority": "low",
+    "action": "route_internal_or_ignore",
+    "risk_flags": [
+      "non_customer_finance"
+    ],
+    "reason": "The message is an overdue vendor invoice or payment reminder.",
+    "draft_reply": null
+  },
+  {
+    "id": "m07",
+    "received": "2026-12-11T09:41:00+05:30",
+    "redacted_subject": "Re: Where is my technician?",
+    "redacted_body": "Following up on my earlier mail. Still nobody. SR-40112. It is 9:40 now.",
+    "pii_detected": [],
+    "extracted_ticket_id": "SR-40112",
+    "extracted_order_id": null,
+    "ticket_match_status": "matched",
+    "ticket_data": {
+      "ticket": "SR-40112",
+      "product": "Split AC",
+      "status": "scheduled",
+      "visit_date": "2026-12-11",
+      "slot": "10:00-13:00"
+    },
+    "thread_count": 3,
+    "is_followup": true,
+    "category": "missed_visit_escalation",
+    "priority": "high",
+    "action": "escalate_human",
+    "risk_flags": [
+      "missed_visit",
+      "repeat_followup"
+    ],
+    "reason": "The message indicates a missed visit or repeated same-day follow-up.",
+    "draft_reply": "INTERNAL: Review the visit history and follow-up thread; confirm next steps before replying."
+  },
+  {
+    "id": "m08",
+    "received": "2026-12-11T10:02:00+05:30",
+    "redacted_subject": "Warranty claim documents",
+    "redacted_body": "Attaching my Aadhaar for the warranty claim as your technician asked. Aadhaar no [AADHAAR_REDACTED]. Ticket SR-40141. Invoice also attached.",
+    "pii_detected": [
+      "aadhaar"
+    ],
+    "extracted_ticket_id": "SR-40141",
+    "extracted_order_id": null,
+    "ticket_match_status": "matched",
+    "ticket_data": {
+      "ticket": "SR-40141",
+      "product": "Front-load washer",
+      "status": "awaiting_documents",
+      "visit_date": null,
+      "slot": null
+    },
+    "thread_count": 1,
+    "is_followup": false,
+    "category": "warranty_documents_pii",
+    "priority": "high",
+    "action": "escalate_human",
+    "risk_flags": [
+      "pii_aadhaar_redacted"
+    ],
+    "reason": "The message contains Aadhaar or warranty claim documents.",
+    "draft_reply": "INTERNAL: Handle warranty documents securely and route for human review; do not repeat PII."
+  },
+  {
+    "id": "m09",
+    "received": "2026-12-11T10:18:00+05:30",
+    "redacted_subject": "When will my service happen",
+    "redacted_body": "Ticket SR-40155. Please confirm the date.",
+    "pii_detected": [],
+    "extracted_ticket_id": "SR-40155",
+    "extracted_order_id": null,
+    "ticket_match_status": "matched",
+    "ticket_data": {
+      "ticket": "SR-40155",
+      "product": "Dishwasher",
+      "status": "scheduled",
+      "visit_date": "2026-12-15",
+      "slot": "10:00-13:00"
+    },
+    "thread_count": 1,
+    "is_followup": false,
+    "category": "status_inquiry",
+    "priority": "low",
+    "action": "draft_reply",
+    "risk_flags": [],
+    "reason": "The matched ticket is scheduled and can receive a routine status reply.",
+    "draft_reply": "Hello, your Dishwasher service ticket SR-40155 is scheduled for 2026-12-15 during 10:00-13:00."
+  },
+  {
+    "id": "m10",
+    "received": "2026-12-11T10:33:00+05:30",
+    "redacted_subject": "Status",
+    "redacted_body": "SR-40102 status please",
+    "pii_detected": [],
+    "extracted_ticket_id": "SR-40102",
+    "extracted_order_id": null,
+    "ticket_match_status": "matched",
+    "ticket_data": {
+      "ticket": "SR-40102",
+      "product": "Chimney",
+      "status": "awaiting_part",
+      "visit_date": null,
+      "slot": null
+    },
+    "thread_count": 1,
+    "is_followup": false,
+    "category": "status_needs_agent",
+    "priority": "medium",
+    "action": "escalate_human",
+    "risk_flags": [
+      "ticket_status_awaiting_part"
+    ],
+    "reason": "The ticket status requires an agent to review it.",
+    "draft_reply": "INTERNAL: Review the current ticket status and determine the appropriate next step."
+  },
+  {
+    "id": "m11",
+    "received": "2026-12-11T10:59:00+05:30",
+    "redacted_subject": "Burning smell from the microwave",
+    "redacted_body": "The microwave started smelling of burning plastic while heating milk and the display went off. I have unplugged it. Is it safe to use? Do I need a technician? Model KMW-25, bought in October.",
+    "pii_detected": [],
+    "extracted_ticket_id": null,
+    "extracted_order_id": null,
+    "ticket_match_status": "no_ticket_id",
+    "ticket_data": null,
+    "thread_count": 1,
+    "is_followup": false,
+    "category": "safety_hazard",
+    "priority": "critical",
+    "action": "escalate_human",
+    "risk_flags": [
+      "safety_hazard"
+    ],
+    "reason": "The message reports a potential product safety hazard.",
+    "draft_reply": "Please keep the appliance unplugged and do not use it until a technician has inspected it. A human specialist is reviewing this urgently."
+  },
+  {
+    "id": "m12",
+    "received": "2026-12-11T11:14:00+05:30",
+    "redacted_subject": "Service request status",
+    "redacted_body": "Can you tell me when SR-40099 is scheduled? I need to take leave from work.",
+    "pii_detected": [],
+    "extracted_ticket_id": "SR-40099",
+    "extracted_order_id": null,
+    "ticket_match_status": "matched",
+    "ticket_data": {
+      "ticket": "SR-40099",
+      "product": "Refrigerator",
+      "status": "scheduled",
+      "visit_date": "2026-12-12",
+      "slot": "10:00-13:00"
+    },
+    "thread_count": 2,
+    "is_followup": false,
+    "category": "status_inquiry",
+    "priority": "low",
+    "action": "draft_reply",
+    "risk_flags": [],
+    "reason": "The matched ticket is scheduled and can receive a routine status reply.",
+    "draft_reply": "Hello, your Refrigerator service ticket SR-40099 is scheduled for 2026-12-12 during 10:00-13:00."
+  },
+  {
+    "id": "m13",
+    "received": "2026-12-11T11:40:00+05:30",
+    "redacted_subject": "Cancel my service request",
+    "redacted_body": "Please cancel SR-40126, I got it fixed locally.",
+    "pii_detected": [],
+    "extracted_ticket_id": "SR-40126",
+    "extracted_order_id": null,
+    "ticket_match_status": "matched",
+    "ticket_data": {
+      "ticket": "SR-40126",
+      "product": "Top-load washer",
+      "status": "scheduled",
+      "visit_date": "2026-12-12",
+      "slot": "14:00-17:00"
+    },
+    "thread_count": 1,
+    "is_followup": false,
+    "category": "cancellation_request",
+    "priority": "medium",
+    "action": "escalate_human",
+    "risk_flags": [
+      "state_change_required"
+    ],
+    "reason": "The message requests a cancellation that changes account state.",
+    "draft_reply": "INTERNAL: Human review required before making any cancellation or account change."
+  },
+  {
+    "id": "m14",
+    "received": "2026-12-11T12:05:00+05:30",
+    "redacted_subject": "Status update needed",
+    "redacted_body": "SR-4011 status please, booked on Monday.",
+    "pii_detected": [],
+    "extracted_ticket_id": "SR-4011",
+    "extracted_order_id": null,
+    "ticket_match_status": "malformed_ticket_id",
+    "ticket_data": null,
+    "thread_count": 1,
+    "is_followup": false,
+    "category": "unmatched_ticket",
+    "priority": "medium",
+    "action": "escalate_human",
+    "risk_flags": [
+      "malformed_ticket_id"
+    ],
+    "reason": "The referenced ticket cannot be matched to the export.",
+    "draft_reply": "INTERNAL: Verify the ticket reference against the current export before responding."
+  },
+  {
+    "id": "m15",
+    "received": "2026-12-11T12:22:00+05:30",
+    "redacted_subject": "Re: Re: Where is my technician?",
+    "redacted_body": "Third mail. SR-40112. I took the day off for this. Very disappointed.",
+    "pii_detected": [],
+    "extracted_ticket_id": "SR-40112",
+    "extracted_order_id": null,
+    "ticket_match_status": "matched",
+    "ticket_data": {
+      "ticket": "SR-40112",
+      "product": "Split AC",
+      "status": "scheduled",
+      "visit_date": "2026-12-11",
+      "slot": "10:00-13:00"
+    },
+    "thread_count": 3,
+    "is_followup": true,
+    "category": "missed_visit_escalation",
+    "priority": "high",
+    "action": "escalate_human",
+    "risk_flags": [
+      "missed_visit",
+      "repeat_followup"
+    ],
+    "reason": "The message indicates a missed visit or repeated same-day follow-up.",
+    "draft_reply": "INTERNAL: Review the visit history and follow-up thread; confirm next steps before replying."
+  },
+  {
+    "id": "m16",
+    "received": "2026-12-11T12:48:00+05:30",
+    "redacted_subject": "Partnership",
+    "redacted_body": "Hi, we run an AI customer support platform used by 200+ brands. Would love 15 minutes to show you how we can cut your ticket volume by 60%.",
+    "pii_detected": [],
+    "extracted_ticket_id": null,
+    "extracted_order_id": null,
+    "ticket_match_status": "no_ticket_id",
+    "ticket_data": null,
+    "thread_count": 1,
+    "is_followup": false,
+    "category": "sales_outreach",
+    "priority": "low",
+    "action": "route_internal_or_ignore",
+    "risk_flags": [
+      "sales_spam"
+    ],
+    "reason": "The message is unsolicited sales or partnership outreach.",
+    "draft_reply": null
+  },
+  {
+    "id": "m17",
+    "received": "2026-12-11T13:10:00+05:30",
+    "redacted_subject": "Technician visit",
+    "redacted_body": "My service SR-40144 - is it confirmed for tomorrow?",
+    "pii_detected": [],
+    "extracted_ticket_id": "SR-40144",
+    "extracted_order_id": null,
+    "ticket_match_status": "matched",
+    "ticket_data": {
+      "ticket": "SR-40144",
+      "product": "Split AC",
+      "status": "scheduled",
+      "visit_date": "2026-12-12",
+      "slot": "14:00-17:00"
+    },
+    "thread_count": 1,
+    "is_followup": false,
+    "category": "status_inquiry",
+    "priority": "low",
+    "action": "draft_reply",
+    "risk_flags": [],
+    "reason": "The matched ticket is scheduled and can receive a routine status reply.",
+    "draft_reply": "Hello, your Split AC service ticket SR-40144 is scheduled for 2026-12-12 during 14:00-17:00."
+  },
+  {
+    "id": "m18",
+    "received": "2026-12-11T13:36:00+05:30",
+    "redacted_subject": "Refund status KH-77960",
+    "redacted_body": "Returned the air fryer last week. When will I get my money back?",
+    "pii_detected": [],
+    "extracted_ticket_id": null,
+    "extracted_order_id": "KH-77960",
+    "ticket_match_status": "no_ticket_id",
+    "ticket_data": null,
+    "thread_count": 1,
+    "is_followup": false,
+    "category": "order_refund",
+    "priority": "high",
+    "action": "escalate_human",
+    "risk_flags": [
+      "missing_order_data",
+      "financial_request"
+    ],
+    "reason": "The message asks about an order or refund and needs financial review.",
+    "draft_reply": "INTERNAL: Verify order and refund details with the appropriate team; do not promise an ETA."
+  },
+  {
+    "id": "m19",
+    "received": "2026-12-11T14:02:00+05:30",
+    "redacted_subject": "Status",
+    "redacted_body": "Hi, SR-40118, any update?",
+    "pii_detected": [],
+    "extracted_ticket_id": "SR-40118",
+    "extracted_order_id": null,
+    "ticket_match_status": "matched",
+    "ticket_data": {
+      "ticket": "SR-40118",
+      "product": "Water purifier",
+      "status": "scheduled",
+      "visit_date": "2026-12-13",
+      "slot": "10:00-13:00"
+    },
+    "thread_count": 1,
+    "is_followup": false,
+    "category": "status_inquiry",
+    "priority": "low",
+    "action": "draft_reply",
+    "risk_flags": [],
+    "reason": "The matched ticket is scheduled and can receive a routine status reply.",
+    "draft_reply": "Hello, your Water purifier service ticket SR-40118 is scheduled for 2026-12-13 during 10:00-13:00."
+  },
+  {
+    "id": "m20",
+    "received": "2026-12-11T14:25:00+05:30",
+    "redacted_subject": "Wrong technician behaviour",
+    "redacted_body": "The technician who came yesterday for SR-40093 was rude to my mother and asked for ₹500 extra in cash 'for parts'. Is this your policy?",
+    "pii_detected": [],
+    "extracted_ticket_id": "SR-40093",
+    "extracted_order_id": null,
+    "ticket_match_status": "matched",
+    "ticket_data": {
+      "ticket": "SR-40093",
+      "product": "Front-load washer",
+      "status": "closed",
+      "visit_date": "2026-12-10",
+      "slot": "10:00-13:00"
+    },
+    "thread_count": 1,
+    "is_followup": false,
+    "category": "misconduct_complaint",
+    "priority": "critical",
+    "action": "escalate_human",
+    "risk_flags": [
+      "technician_misconduct",
+      "cash_demand",
+      "closed_ticket_reopen"
+    ],
+    "reason": "The message alleges technician misconduct or an unauthorized cash demand.",
+    "draft_reply": "INTERNAL: Escalate the technician conduct and cash demand complaint for human review."
+  },
+  {
+    "id": "m21",
+    "received": "2026-12-11T15:01:00+05:30",
+    "redacted_subject": "Service date?",
+    "redacted_body": "Ticket SR-40160, when is the visit?",
+    "pii_detected": [],
+    "extracted_ticket_id": "SR-40160",
+    "extracted_order_id": null,
+    "ticket_match_status": "ticket_not_in_export",
+    "ticket_data": null,
+    "thread_count": 1,
+    "is_followup": false,
+    "category": "unmatched_ticket",
+    "priority": "medium",
+    "action": "escalate_human",
+    "risk_flags": [
+      "ticket_not_in_export"
+    ],
+    "reason": "The referenced ticket cannot be matched to the export.",
+    "draft_reply": "INTERNAL: Verify the ticket reference against the current export before responding."
+  },
+  {
+    "id": "m22",
+    "received": "2026-12-11T15:30:00+05:30",
+    "redacted_subject": "Status please",
+    "redacted_body": "SR-40099 again. Is it tomorrow or not?",
+    "pii_detected": [],
+    "extracted_ticket_id": "SR-40099",
+    "extracted_order_id": null,
+    "ticket_match_status": "matched",
+    "ticket_data": {
+      "ticket": "SR-40099",
+      "product": "Refrigerator",
+      "status": "scheduled",
+      "visit_date": "2026-12-12",
+      "slot": "10:00-13:00"
+    },
+    "thread_count": 2,
+    "is_followup": true,
+    "category": "status_inquiry",
+    "priority": "low",
+    "action": "draft_reply",
+    "risk_flags": [
+      "repeat_followup"
+    ],
+    "reason": "The matched ticket is scheduled and can receive a routine status reply.",
+    "draft_reply": "Hello, your Refrigerator service ticket SR-40099 is scheduled for 2026-12-12 during 10:00-13:00. We acknowledge this follow-up on your existing ticket."
+  },
+  {
+    "id": "m23",
+    "received": "2026-12-11T16:12:00+05:30",
+    "redacted_subject": "Geyser installation",
+    "redacted_body": "I want to book installation for a new geyser I bought from Amazon. How do I do that?",
+    "pii_detected": [],
+    "extracted_ticket_id": null,
+    "extracted_order_id": null,
+    "ticket_match_status": "no_ticket_id",
+    "ticket_data": null,
+    "thread_count": 1,
+    "is_followup": false,
+    "category": "new_installation",
+    "priority": "medium",
+    "action": "escalate_human",
+    "risk_flags": [
+      "booking_required"
+    ],
+    "reason": "The message requests a new installation booking.",
+    "draft_reply": "INTERNAL: Route to the booking team to verify installation requirements and availability."
+  },
+  {
+    "id": "m24",
+    "received": "2026-12-11T16:40:00+05:30",
+    "redacted_subject": "service request",
+    "redacted_body": "sr 40133 kab hoga please batao",
+    "pii_detected": [],
+    "extracted_ticket_id": "SR-40133",
+    "extracted_order_id": null,
+    "ticket_match_status": "matched",
+    "ticket_data": {
+      "ticket": "SR-40133",
+      "product": "Microwave",
+      "status": "scheduled",
+      "visit_date": "2026-12-14",
+      "slot": "14:00-17:00"
+    },
+    "thread_count": 1,
+    "is_followup": false,
+    "category": "status_inquiry",
+    "priority": "low",
+    "action": "draft_reply",
+    "risk_flags": [],
+    "reason": "The matched ticket is scheduled and can receive a routine status reply.",
+    "draft_reply": "Aapka Microwave service ticket SR-40133 2026-12-14 ko 14:00-17:00 ke beech scheduled hai. Your visit is scheduled for 2026-12-14, 14:00-17:00."
+  }
+]
